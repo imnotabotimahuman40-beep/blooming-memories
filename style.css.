@@ -1,0 +1,91 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #302039, #090711 75%);
+  color: #fff;
+  font-family: Georgia, serif;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+.intro {
+  padding: 35px 15px 15px;
+}
+
+.intro h1 {
+  font-size: clamp(28px, 7vw, 48px);
+  color: #ffd6e8;
+  text-shadow: 0 0 20px #e88bb5;
+  letter-spacing: 2px;
+}
+
+.intro p {
+  margin-top: 12px;
+  color: #e9c5d8;
+  font-size: 16px;
+  letter-spacing: 1px;
+}
+
+main {
+  width: 100%;
+  max-width: 750px;
+  margin: auto;
+  padding: 15px;
+}
+
+.garden {
+  width: 100%;
+  height: 55vh;
+  min-height: 300px;
+  border: 1px solid rgba(255, 190, 220, 0.25);
+  border-radius: 22px;
+  overflow: hidden;
+  background: radial-gradient(circle, #302039, #080711);
+  box-shadow: 0 0 35px rgba(235, 130, 190, 0.15);
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.upload {
+  padding: 22px 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.upload label,
+.upload button {
+  padding: 13px 24px;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #e88bb5, #a65b9b);
+  color: white;
+  border: none;
+  font-size: 15px;
+  cursor: pointer;
+  box-shadow: 0 0 20px rgba(232, 139, 181, 0.25);
+}
+
+.upload input {
+  display: none;
+}
+
+.upload button:active {
+  transform: scale(0.96);
+}
+
+footer {
+  padding: 15px;
+  color: #d7a9c5;
+  font-size: 13px;
+}
